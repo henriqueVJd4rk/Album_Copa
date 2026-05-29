@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a3d1f" />
+  <meta name="description" content="Álbum de Figurinhas - Copa do Mundo 2026 · Código 005460ABR" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Copa 2026" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Álbum Copa 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-trophy">🏆</span>
+        <div>
+          <div class="logo-title">COPA 2026</div>
+          <div class="logo-sub">Álbum · Código 005460ABR</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="progress-wrap">
+          <div class="progress-label"><span id="count-filled">0</span>/<span id="count-total">0</span></div>
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+        <button id="install-btn" class="install-btn" style="display:none">📲 Instalar</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="album">Álbum</button>
+    <button class="tab" data-tab="grupos">Grupos</button>
+    <button class="tab" data-tab="extras">Extras</button>
+  </nav>
+
+  <main class="main">
+
+    <!-- ABA ÁLBUM -->
+    <section id="tab-album" class="tab-content active">
+      <div class="toolbar">
+        <input type="text" id="search" placeholder="🔍 Buscar seleção ou código..." class="search-input" />
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="owned">Tenho</button>
+          <button class="filter-btn" data-filter="missing">Faltam</button>
+        </div>
+      </div>
+      <div id="album-grid"></div>
+    </section>
+
+    <!-- ABA GRUPOS -->
+    <section id="tab-grupos" class="tab-content">
+      <div class="grupos-grid" id="grupos-grid"></div>
+    </section>
+
+    <!-- ABA EXTRAS -->
+    <section id="tab-extras" class="tab-content">
+
+      <div class="extras-section">
+        <h2 class="extras-title">🌍 FIFA World Cup History</h2>
+        <p class="extras-desc">Figurinhas FWC09–FWC19 da planilha oficial</p>
+        <div class="album-grid small-grid" id="fwc-grid"></div>
+      </div>
+
+      <div class="extras-section">
+        <h2 class="extras-title">🌟 Especiais da Copa</h2>
+        <div class="album-grid small-grid" id="extras-grid"></div>
+      </div>
+
+      <div class="extras-section">
+        <h2 class="extras-title sponsor-title">🥤 Coca-Cola · CC1–CC14</h2>
+        <p class="extras-desc">Figurinhas do patrocinador oficial</p>
+        <div class="album-grid small-grid" id="coca-grid"></div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
